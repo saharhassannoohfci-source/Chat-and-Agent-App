@@ -1,0 +1,5 @@
+{
+  "A1001": {"status": "shipped", "items": ["USB-C cable", "Phone case"], "total": 24.98, "eta": "2026-12-22"},
+  "A1002": {"status": "processing", "items": ["Mechanical keyboard"], "total": 89.00, "eta": "2026-12-27"},
+  "A1003": {"status": "delivered", "items": ["Desk lamp", "Notebook x3"], "total": 41.50, "eta": null}
+}
